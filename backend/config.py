@@ -14,7 +14,7 @@ class Settings(BaseSettings):
     )
 
     llm_api_key: str = Field(min_length=1)
-    llm_model: str = "gpt-4o-mini"
+    llm_model: str = "gemini-2.5-flash"
     llm_timeout_seconds: float = 60.0
     max_notes_chars: int = 100_000
 

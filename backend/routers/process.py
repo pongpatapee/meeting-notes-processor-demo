@@ -1,7 +1,7 @@
 import logging
 
 from fastapi import APIRouter, Depends, HTTPException
-from langchain_openai import ChatOpenAI
+from langchain_core.language_models import BaseChatModel
 
 from config import settings
 from dependencies import get_llm
@@ -16,7 +16,7 @@ router = APIRouter(tags=["process"])
 @router.post("/process", response_model=MeetingSummary)
 async def process_meeting_notes(
     body: ProcessRequest,
-    llm: ChatOpenAI = Depends(get_llm),
+    llm: BaseChatModel = Depends(get_llm),
 ) -> MeetingSummary:
     notes = body.resolved_notes()
     if len(notes) > settings.max_notes_chars:
