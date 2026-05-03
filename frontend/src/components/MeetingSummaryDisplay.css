@@ -1,0 +1,53 @@
+.meeting-summary {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.meeting-summary__heading {
+  font-size: 1.1rem;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.meeting-summary__heading:first-of-type {
+  margin-top: 0;
+}
+
+.meeting-summary__prose {
+  margin: 0;
+  line-height: 1.55;
+  color: var(--text-h);
+}
+
+.meeting-summary__empty {
+  margin: 0;
+  color: var(--text);
+  font-style: italic;
+}
+
+.meeting-summary__list {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--text-h);
+  line-height: 1.5;
+}
+
+.meeting-summary__list li {
+  margin-bottom: 0.35rem;
+}
+
+.meeting-summary__action-text {
+  display: block;
+}
+
+.meeting-summary__owner {
+  display: inline-block;
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.meeting-summary__owner--muted {
+  font-style: italic;
+}

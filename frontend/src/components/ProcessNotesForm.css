@@ -1,0 +1,88 @@
+.process-notes-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.process-notes-form__label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.process-notes-form__textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.75rem 0.85rem;
+  font: inherit;
+  line-height: 1.45;
+  color: var(--text-h);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  resize: vertical;
+  min-height: 12rem;
+}
+
+.process-notes-form__textarea:focus {
+  outline: none;
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 3px var(--accent-bg);
+}
+
+.process-notes-form__textarea:disabled {
+  opacity: 0.75;
+}
+
+.process-notes-form__actions {
+  margin-top: 0.5rem;
+}
+
+.process-notes-form__submit {
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.55rem 1.15rem;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--text-h);
+  background: var(--accent-bg);
+  border: 2px solid var(--accent-border);
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+}
+
+.process-notes-form__submit:hover:not(:disabled) {
+  background: var(--accent-bg);
+  border-color: var(--accent);
+}
+
+.process-notes-form__submit:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.process-notes-form__submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.process-notes-form__message {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+}
+
+.process-notes-form__message--warn {
+  color: var(--text-h);
+}
+
+.process-notes-form__message--error {
+  color: #b91c1c;
+}
+
+@media (prefers-color-scheme: dark) {
+  .process-notes-form__message--error {
+    color: #fca5a5;
+  }
+}

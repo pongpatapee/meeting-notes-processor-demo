@@ -1,0 +1,21 @@
+.meeting-notes-page {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+.meeting-notes-page__header {
+  margin-bottom: 1.75rem;
+}
+
+.meeting-notes-page__title {
+  font-size: 1.75rem;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.35rem;
+}
+
+.meeting-notes-page__lead {
+  margin: 0;
+  color: var(--text);
+  font-size: 1rem;
+}
