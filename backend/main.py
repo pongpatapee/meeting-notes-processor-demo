@@ -1,7 +1,11 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from routers.process import router as process_router
+
 app = FastAPI(title="Meeting Notes Processor")
+
+app.include_router(process_router)
 
 app.add_middleware(
     CORSMiddleware,
